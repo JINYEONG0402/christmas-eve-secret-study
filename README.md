@@ -1,5 +1,9 @@
 # 크리스마스 이브의 비밀 서재 (컴퓨터 판)
 
+## ⬇️ [게임 내려받기 (SecretStudy_PC.zip, 595 MB)](https://github.com/JINYEONG0402/christmas-eve-secret-study/releases/latest/download/SecretStudy_PC.zip)
+
+압축을 풀고 `SecretStudy.exe`를 실행하세요. Windows 10/11 64비트용입니다.
+
 크리스마스 이브, 텅 빈 복도에서 흐느끼는 소리가 들립니다.
 서재의 비밀을 풀고 사라진 문을 되찾으세요. 시간제한은 없습니다.
 
